@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maorshabat15.github.io/sitemap.xml
+Sitemap: https://maorshabat15.github.io/b2b-automation-blueprints/sitemap.xml
+Sitemap: https://maorshabat15.github.io/israel-supermarket-drops/sitemap.xml
