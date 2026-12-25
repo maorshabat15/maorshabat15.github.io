@@ -1,0 +1,82 @@
+[
+  {
+    "Store": "beardbrand.com",
+    "Product": "Bold Fortune Classic Beard Bundle",
+    "Category": "Bundles",
+    "Price": 119.85,
+    "Compare-at price": 141,
+    "Currency": "USD",
+    "In stock": "Yes",
+    "Source": "https://beardbrand.com/products/bold-fortune-classic-beard-bundle"
+  },
+  {
+    "Store": "graza.co",
+    "Product": "Frizzle 3L Tin",
+    "Category": "Extra Virgin Olive Oil",
+    "Price": 24,
+    "Compare-at price": null,
+    "Currency": "USD",
+    "In stock": "Yes",
+    "Source": "https://graza.co/products/frizzle-3l-tin-casepack"
+  },
+  {
+    "Store": "byoma.com",
+    "Product": "Brightening Body Lotion",
+    "Category": null,
+    "Price": 12.99,
+    "Compare-at price": null,
+    "Currency": "USD",
+    "In stock": "No",
+    "Source": "https://byoma.com/products/brightening-body-lotion"
+  },
+  {
+    "Store": "everymanjack.com",
+    "Product": "John Deere Body Wash",
+    "Category": "Body Wash",
+    "Price": 8.48,
+    "Compare-at price": null,
+    "Currency": "USD",
+    "In stock": "Yes",
+    "Source": "https://everymanjack.com/products/john-deere-body-wash"
+  },
+  {
+    "Store": "functionofbeauty.com",
+    "Product": "Custom Co-Wash",
+    "Category": "cowash",
+    "Price": 22,
+    "Compare-at price": null,
+    "Currency": "USD",
+    "In stock": "Yes",
+    "Source": "https://functionofbeauty.com/products/cowash"
+  },
+  {
+    "Store": "glossier.com",
+    "Product": "Odds + Ends Trinket Tray",
+    "Category": "Merch",
+    "Price": 24,
+    "Compare-at price": null,
+    "Currency": "USD",
+    "In stock": "Yes",
+    "Source": "https://glossier.com/products/odds-ends-trinket-tray"
+  },
+  {
+    "Store": "hawthorne.co",
+    "Product": "The Surround Scent Collection",
+    "Category": null,
+    "Price": 165,
+    "Compare-at price": 195,
+    "Currency": "USD",
+    "In stock": "Yes",
+    "Source": "https://hawthorne.co/products/the-surround-set-collection"
+  },
+  {
+    "Store": "hellobubble.com",
+    "Product": "The Perfect Balance Bundle",
+    "Category": null,
+    "Price": 59,
+    "Compare-at price": 67,
+    "Currency": "USD",
+    "In stock": "Yes",
+    "Source": "https://hellobubble.com/products/the-perfect-balance-bundle"
+  }
+]

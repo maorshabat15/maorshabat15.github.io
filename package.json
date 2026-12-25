@@ -6,5 +6,5 @@
   "type": "module",
   "license": "MIT",
   "engines": { "node": ">=20" },
-  "scripts": { "test": "node --test", "scan": "node scripts/secret-scan.mjs" }
+  "scripts": { "build": "node scripts/build-samples.mjs", "test": "node --test", "scan": "node scripts/secret-scan.mjs" }
 }

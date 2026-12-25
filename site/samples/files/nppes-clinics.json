@@ -1,0 +1,74 @@
+[
+  {
+    "Clinic": "Access Dental of 7th Street",
+    "Specialty": "Dentist",
+    "City": "Austin",
+    "State": "TX",
+    "Registered": "2008-03-21",
+    "Record updated": "2026-10-08",
+    "NPI (organization)": "1174794762"
+  },
+  {
+    "Clinic": "Access Dental of Rundberg",
+    "Specialty": "Dentist, General Practice",
+    "City": "Austin",
+    "State": "TX",
+    "Registered": "2008-03-21",
+    "Record updated": "2026-10-14",
+    "NPI (organization)": "1265603856"
+  },
+  {
+    "Clinic": "A&R Family Dental Practice, LLC",
+    "Specialty": "Dentist, General Practice",
+    "City": "Miami",
+    "State": "FL",
+    "Registered": "2025-02-10",
+    "Record updated": "2025-02-10",
+    "NPI (organization)": "1144035999"
+  },
+  {
+    "Clinic": "Abh of Florida, LLC",
+    "Specialty": "Dentist",
+    "City": "Miami",
+    "State": "FL",
+    "Registered": "2021-12-07",
+    "Record updated": "2025-10-17",
+    "NPI (organization)": "1306504378"
+  },
+  {
+    "Clinic": "Accord Enterprises Professional LLC",
+    "Specialty": "Dentist, General Practice",
+    "City": "Denver",
+    "State": "CO",
+    "Registered": "2007-01-12",
+    "Record updated": "2025-12-09",
+    "NPI (organization)": "1518017151"
+  },
+  {
+    "Clinic": "Cherry Creek Restorative Dentistry",
+    "Specialty": "Dentist, Prosthodontics",
+    "City": "Denver",
+    "State": "CO",
+    "Registered": "2024-02-19",
+    "Record updated": "2024-02-19",
+    "NPI (organization)": "1386409266"
+  },
+  {
+    "Clinic": "3901 West PLLC",
+    "Specialty": "Dentist",
+    "City": "Phoenix",
+    "State": "AZ",
+    "Registered": "2024-01-16",
+    "Record updated": "2024-01-16",
+    "NPI (organization)": "1740051929"
+  },
+  {
+    "Clinic": "Advanced Smiles Center LLC",
+    "Specialty": "Dentist, General Practice",
+    "City": "Phoenix",
+    "State": "AZ",
+    "Registered": "2026-02-03",
+    "Record updated": "2026-02-03",
+    "NPI (organization)": "1376493767"
+  }
+]

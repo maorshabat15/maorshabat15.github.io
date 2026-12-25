@@ -1,0 +1,82 @@
+[
+  {
+    "Company": "IKEA",
+    "Type": "Organization",
+    "City": "Delft",
+    "Country": "NL",
+    "Phone found": "No",
+    "Email found": "No",
+    "Social profiles": 4,
+    "Source": "https://www.ikea.com"
+  },
+  {
+    "Company": "Porter & York Brand Meats",
+    "Type": "LocalBusiness",
+    "City": "Woodinville",
+    "Country": "US",
+    "Phone found": "Yes",
+    "Email found": "No",
+    "Social profiles": 0,
+    "Source": "https://porterandyork.com"
+  },
+  {
+    "Company": "Strictly Medicinal Seeds",
+    "Type": "Organization",
+    "City": "Williams",
+    "Country": "US",
+    "Phone found": "No",
+    "Email found": "Yes",
+    "Social profiles": 2,
+    "Source": "https://strictlymedicinalseeds.com"
+  },
+  {
+    "Company": "Rare Beauty",
+    "Type": "HealthAndBeautyBusiness",
+    "City": "El Segundo",
+    "Country": "US",
+    "Phone found": "Yes",
+    "Email found": "No",
+    "Social profiles": 0,
+    "Source": "https://rarebeauty.com"
+  },
+  {
+    "Company": "Supergoop!",
+    "Type": "Organization",
+    "City": "New York",
+    "Country": "US",
+    "Phone found": "Yes",
+    "Email found": "No",
+    "Social profiles": 4,
+    "Source": "https://supergoop.com"
+  },
+  {
+    "Company": "Beauty & Seoul",
+    "Type": "Organization",
+    "City": "Grantham",
+    "Country": "GB",
+    "Phone found": "Yes",
+    "Email found": "No",
+    "Social profiles": 0,
+    "Source": "https://beautyandseoul.co.uk"
+  },
+  {
+    "Company": "Beauty Affairs",
+    "Type": "LocalBusiness",
+    "City": "Sydney",
+    "Country": "AU",
+    "Phone found": "Yes",
+    "Email found": "No",
+    "Social profiles": 4,
+    "Source": "https://www.beautyaffairs.co.uk"
+  },
+  {
+    "Company": "FAB",
+    "Type": "Organization",
+    "City": "Huntington Beach",
+    "Country": "US",
+    "Phone found": "Yes",
+    "Email found": "No",
+    "Social profiles": 0,
+    "Source": "https://fragranceandbeauty.com"
+  }
+]

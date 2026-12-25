@@ -1,0 +1,74 @@
+[
+  {
+    "Vendor": "supabase.com",
+    "Plan": "Free",
+    "Monthly price": 0,
+    "Currency": "USD",
+    "Main limit": "Unlimited API requests",
+    "Captured": "2026-12-25",
+    "Source": "https://supabase.com/pricing"
+  },
+  {
+    "Vendor": "supabase.com",
+    "Plan": "Pro",
+    "Monthly price": 25,
+    "Currency": "USD",
+    "Main limit": "100,000 monthly active users then $0.00325 per MAU",
+    "Captured": "2026-12-25",
+    "Source": "https://supabase.com/pricing"
+  },
+  {
+    "Vendor": "supabase.com",
+    "Plan": "Team",
+    "Monthly price": 599,
+    "Currency": "USD",
+    "Main limit": "SOC2 & ISO 27001",
+    "Captured": "2026-12-25",
+    "Source": "https://supabase.com/pricing"
+  },
+  {
+    "Vendor": "n8n.io",
+    "Plan": "Starter",
+    "Monthly price": 20,
+    "Currency": "EUR",
+    "Main limit": "1 shared project",
+    "Captured": "2026-12-25",
+    "Source": "https://n8n.io/pricing/"
+  },
+  {
+    "Vendor": "n8n.io",
+    "Plan": "Pro",
+    "Monthly price": 50,
+    "Currency": "EUR",
+    "Main limit": "3 shared projects",
+    "Captured": "2026-12-25",
+    "Source": "https://n8n.io/pricing/"
+  },
+  {
+    "Vendor": "n8n.io",
+    "Plan": "Business",
+    "Monthly price": 667,
+    "Currency": "EUR",
+    "Main limit": "6 shared projects",
+    "Captured": "2026-12-25",
+    "Source": "https://n8n.io/pricing/"
+  },
+  {
+    "Vendor": "resend.com",
+    "Plan": "Free",
+    "Monthly price": 0,
+    "Currency": "USD",
+    "Main limit": "100 emails a day",
+    "Captured": "2026-12-25",
+    "Source": "https://resend.com/pricing"
+  },
+  {
+    "Vendor": "resend.com",
+    "Plan": "Pro",
+    "Monthly price": 20,
+    "Currency": "USD",
+    "Main limit": "All Free features",
+    "Captured": "2026-12-25",
+    "Source": "https://resend.com/pricing"
+  }
+]

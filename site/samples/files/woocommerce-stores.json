@@ -1,0 +1,66 @@
+[
+  {
+    "Brand": "House of Malt",
+    "Currency": "GBP",
+    "Median price (sampled)": 64.47,
+    "Example product": "Glengoyne 12 Year Old Highland Single Malt Scotch Whisky 70cl",
+    "Category": "Highland Whisky",
+    "Source": "https://houseofmalt.co.uk"
+  },
+  {
+    "Brand": "Porter & York Brand Meats",
+    "Currency": "USD",
+    "Median price (sampled)": 15,
+    "Example product": "31/40 Shrimp – 2LB",
+    "Category": "Seafood",
+    "Source": "https://porterandyork.com"
+  },
+  {
+    "Brand": "Turtle Tree Seed",
+    "Currency": "USD",
+    "Median price (sampled)": 4,
+    "Example product": "NEW! Luffa Gourd 972",
+    "Category": "Unusual Crops",
+    "Source": "https://turtletreeseed.org"
+  },
+  {
+    "Brand": "Badeloft USA",
+    "Currency": "USD",
+    "Median price (sampled)": 850,
+    "Example product": "Stainless Steel Sink ES-UB-04-XL",
+    "Category": "Ramp Sinks",
+    "Source": "https://badeloftusa.com"
+  },
+  {
+    "Brand": "Common Wealth Seed Growers",
+    "Currency": "USD",
+    "Median price (sampled)": 4.75,
+    "Example product": "Jin Dong Ae x Mini Paulista F4 Summer Squash – Research Sample (Certified Organic)",
+    "Category": "New for 2027!",
+    "Source": "https://commonwealthseeds.com"
+  },
+  {
+    "Brand": "CUSTHOM",
+    "Currency": "USD",
+    "Median price (sampled)": 29,
+    "Example product": "VALE WALLPAPER | Auburn",
+    "Category": "COMMERCIAL WALLPAPER",
+    "Source": "https://custhom.co.uk"
+  },
+  {
+    "Brand": "JOCO Cups",
+    "Currency": "AUD",
+    "Median price (sampled)": 49.95,
+    "Example product": "Active Flask Utility Insulated 16oz",
+    "Category": "Insulated Bottles",
+    "Source": "https://jococups.com"
+  },
+  {
+    "Brand": "Nalgene",
+    "Currency": "USD",
+    "Median price (sampled)": 18.99,
+    "Example product": "32oz Wide Mouth Mythical Creatures Bottle",
+    "Category": "By Shape",
+    "Source": "https://nalgene.com"
+  }
+]
